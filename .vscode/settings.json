@@ -1,0 +1,10 @@
+{
+  "[cpp]": {
+    "editor.suggest.insertMode": "replace",
+    "editor.defaultFormatter": "ms-vscode.cpptools",
+    "editor.inlineSuggest.enabled": false,
+  },
+  "github.copilot.enable": {
+    "*": false,
+  },
+}
