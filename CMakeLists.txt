@@ -4,6 +4,8 @@ project(learn_electron LANGUAGES CXX)
 
 add_executable(learn-electron
   src/main.cpp
+  src/runtime.cpp
+  src/runtime.h
 )
 
 target_compile_features(learn-electron PRIVATE cxx_std_20)
