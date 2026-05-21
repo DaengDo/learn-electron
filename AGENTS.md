@@ -15,6 +15,15 @@ Assume the project starts from a small C++ executable/runtime. JavaScript APIs a
 
 Optimize for clarity, visible tradeoffs, and incremental understanding over completeness, polish, or compatibility.
 
+## Local References
+
+Local Electron reference clones may exist outside this repo:
+
+- `C:\coding\electron-reference` for current Electron source structure
+- `C:\coding\electron-history` for early Electron / Atom Shell history and tags
+
+Use them only as references. Translate Electron ideas into the smallest learning-focused C++ step for this project.
+
 ## What We Are Building
 
 A minimal C++ runtime inspired by Electron:
