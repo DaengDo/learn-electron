@@ -1,22 +1,20 @@
-#ifndef LEARN_ELECTRON_SRC_NATIVE_WINDOW_H
-#define LEARN_ELECTRON_SRC_NATIVE_WINDOW_H
+#ifndef LEARN_ELECTRON_SRC_NATIVE_WINDOW_H_
+#define LEARN_ELECTRON_SRC_NATIVE_WINDOW_H_
 
-#include <Windows.h>
-
-#include <string>
+#include <windows.h>
 
 class Runtime;
 
 class NativeWindow {
  public:
-  explicit NativeWindow(Runtime& runtime, const char* windowTitle);
+  explicit NativeWindow(Runtime& runtime, const char* window_title);
 
   ~NativeWindow() = default;
 
-  void showWindow();
+  void Show();
 
  private:
-  HWND window_handle = nullptr;  // 창 하나를 가리키는 핸들
+  HWND window_handle_ = nullptr;  // 창 하나를 가리키는 핸들
 };
 
 #endif

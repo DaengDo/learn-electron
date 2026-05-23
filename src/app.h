@@ -1,5 +1,5 @@
-#ifndef LEARN_ELECTRON_SRC_APP_H
-#define LEARN_ELECTRON_SRC_APP_H
+#ifndef LEARN_ELECTRON_SRC_APP_H_
+#define LEARN_ELECTRON_SRC_APP_H_
 
 class App {
  public:
@@ -7,9 +7,9 @@ class App {
 
   ~App() = default;
 
-  void onReady();
+  void OnReady();
 
-  void onQuit();
+  void OnQuit();
 };
 
 #endif

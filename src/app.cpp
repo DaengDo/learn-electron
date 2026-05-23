@@ -2,6 +2,6 @@
 
 #include <iostream>
 
-void App::onReady() { std::cout << "app becomes ready" << std::endl; }
+void App::OnReady() { std::cout << "app becomes ready\n"; }
 
-void App::onQuit() { std::cout << "app quits" << std::endl; }
+void App::OnQuit() { std::cout << "app quits\n"; }

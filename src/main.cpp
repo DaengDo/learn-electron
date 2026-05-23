@@ -1,4 +1,4 @@
-#include <Windows.h>
+#include <windows.h>
 
 #include <iostream>
 #include <stdexcept>
@@ -12,7 +12,7 @@ int main() {
 
     Runtime runtime{"LearnWinClass", "mainWinTitle"};
 
-    runtime.run(app);
+    runtime.Run(app);
 
     return 0;
   } catch (const std::exception& e) {
