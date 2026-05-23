@@ -8,6 +8,8 @@ add_executable(learn-electron
   src/runtime.h
   src/app.cpp
   src/app.h
+  src/native_window.cpp
+  src/native_window.h
 )
 
 target_compile_features(learn-electron PRIVATE cxx_std_20)

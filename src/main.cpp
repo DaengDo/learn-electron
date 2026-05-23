@@ -9,7 +9,8 @@
 int main() {
   try {
     App app{};
-    Runtime runtime{"LearnWinClass"};
+
+    Runtime runtime{"LearnWinClass", "mainWinTitle"};
 
     runtime.run(app);
 
