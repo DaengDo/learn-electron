@@ -6,6 +6,8 @@ add_executable(learn-electron
   src/main.cpp
   src/runtime.cpp
   src/runtime.h
+  src/app.cpp
+  src/app.h
 )
 
 target_compile_features(learn-electron PRIVATE cxx_std_20)

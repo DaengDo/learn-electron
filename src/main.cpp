@@ -3,13 +3,15 @@
 #include <iostream>
 #include <stdexcept>
 
+#include "app.h"
 #include "runtime.h"
 
 int main() {
   try {
-    Runtime runtime("LearnWinClass");
+    App app{};
+    Runtime runtime{"LearnWinClass"};
 
-    runtime.run();
+    runtime.run(app);
 
     return 0;
   } catch (const std::exception& e) {

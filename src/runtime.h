@@ -5,6 +5,8 @@
 
 #include <string>
 
+class App;
+
 class Runtime {
  public:
   Runtime(const char* className);
@@ -15,9 +17,11 @@ class Runtime {
 
   void createMainWindow();
 
+  void showWindow();
+
   void runMessageLoop();
 
-  void run();
+  void run(App& app);
 
  private:
   static LRESULT CALLBACK WindowProc(HWND hwnd, UINT message, WPARAM wparam,

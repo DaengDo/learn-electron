@@ -2,8 +2,11 @@
 
 #include <Windows.h>
 
+#include <iostream>
 #include <stdexcept>
 #include <string>
+
+#include "app.h"
 
 Runtime::Runtime(const char* className) {
   class_name = className;
@@ -47,14 +50,26 @@ void Runtime::createMainWindow() {
       nullptr);                  // 창 생성 시 추가로 넘길 사용자 데이터
 }
 
+void Runtime::showWindow() {
+  std::cout << "window appears\n";
+
+  ShowWindow(window_handle, SW_SHOW);
+}
+
 void Runtime::runMessageLoop() {
+  std::cout << "message loop runs\n";
+
   while (GetMessage(&message, nullptr, 0, 0)) {
     TranslateMessage(&message);  // 필요하면 키보드 메시지를 문자 메시지로 보완
     DispatchMessage(&message);   // 메시지를 해당 창의 WindowProc 함수로 보냄
   }
 }
 
-void Runtime::run() {
+void Runtime::run(App& app) {
+  std::cout << "native runtime starts\n";
+
+  app.onReady();
+
   registerWindowClass();
   createMainWindow();
 
@@ -62,7 +77,9 @@ void Runtime::run() {
     throw std::runtime_error("CreateWindowEx failed");
   }
 
-  ShowWindow(window_handle, SW_SHOW);
+  showWindow();
 
   runMessageLoop();
+
+  app.onQuit();
 }
