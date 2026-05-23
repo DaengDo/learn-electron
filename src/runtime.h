@@ -1,5 +1,5 @@
-#ifndef RUNTIME_H
-#define RUNTIME_H
+#ifndef LEARN_ELECTRON_SRC_RUNTIME_H
+#define LEARN_ELECTRON_SRC_RUNTIME_H
 
 #include <Windows.h>
 
