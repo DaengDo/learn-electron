@@ -7,6 +7,7 @@
 
 #include "app.h"
 #include "native_window.h"
+#include "renderer.h"
 
 Runtime::Runtime(const char* class_name, const char* main_window_title)
     : class_name_(class_name),
@@ -19,9 +20,23 @@ Runtime::~Runtime() = default;
 LRESULT CALLBACK Runtime::WindowProcedure(HWND hwnd, UINT message,
                                           WPARAM wparam, LPARAM lparam) {
   switch (message) {
-    case WM_DESTROY:
+    case WM_PAINT: {
+      PAINTSTRUCT paint;
+      HDC device_context = BeginPaint(hwnd, &paint);
+
+      Renderer renderer{};
+
+      renderer.Paint(device_context);
+
+      EndPaint(hwnd, &paint);
+
+      return 0;
+    }
+
+    case WM_DESTROY: {
       PostQuitMessage(0);
       return 0;
+    }
   }
 
   return DefWindowProc(hwnd, message, wparam, lparam);
