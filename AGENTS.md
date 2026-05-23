@@ -60,6 +60,16 @@ Use explicit names like `runtime`, `bootstrap`, `app`, `window`, `renderer`, `ip
 
 Comments and docs should briefly explain why a layer exists, not just what the code does.
 
+## Learning Mode Guardrail
+
+This is a learning project. Do not edit files, apply patches, or run corrective refactors unless the user explicitly asks for code changes.
+
+When the user asks why something fails, how something works, or how to structure code, explain the cause and provide small example snippets, but let the user make the changes.
+
+Treat questions like "why does this happen?", "what should I do?", "can you figure out the cause?", and "help me understand this error" as teaching requests, not permission to modify files.
+
+Before making any file changes, briefly state exactly what will be changed and wait for explicit approval.
+
 ## Implementation Principles
 
 - Start with the smallest working C++ version that demonstrates the idea.
